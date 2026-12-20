@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NEON QUEST | Gaming World</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- LOGIN PAGE -->
+    <section id="loginPage" class="login-page">
+        <div class="login-box">
+            <div class="logo">🎮 NEON QUEST</div>
+            <p class="subtitle">ENTER THE GAMING WORLD</p>
+
+            <input type="text" id="username" placeholder="Enter your username">
+            <input type="password" id="password" placeholder="Enter your password">
+
+            <button onclick="login()">START ADVENTURE</button>
+            <p id="loginMessage"></p>
+            <small>Demo login: Enter any username and password.</small>
+        </div>
+    </section>
+
+    <!-- MAIN WEBSITE -->
+    <main id="mainPage" class="hidden">
+
+        <header>
+            <div class="logo">🎮 NEON QUEST</div>
+            <nav>
+                <a href="#home">Home</a>
+                <a href="#games">Games</a>
+                <a href="#about">About</a>
+            </nav>
+            <button class="logout" onclick="logout()">Logout ↗</button>
+        </header>
+
+        <!-- HERO -->
+        <section id="home" class="hero">
+            <div class="hero-content">
+                <span class="tag">WELCOME TO YOUR NEXT ADVENTURE</span>
+                <h1>PLAY BEYOND<br><span>LIMITS.</span></h1>
+                <p>Explore games, collect stars, beat your high score and become a legend!</p>
+                <button onclick="scrollToGames()">EXPLORE GAMES →</button>
+            </div>
+            <div class="hero-image">
+                <div class="planet">👾</div>
+                <div class="orbit"></div>
+                <div class="floating-star">⭐</div>
+            </div>
+        </section>
+
+        <!-- GAME SECTION -->
+        <section id="games" class="games-section">
+            <h2>CHOOSE YOUR GAME</h2>
+            <p class="section-desc">Your adventure starts here!</p>
+
+            <div class="game-card">
+                <div class="game-icon">🌟</div>
+                <h3>STAR CATCHER</h3>
+                <p>Catch the falling stars and earn as many points as possible!</p>
+                <button onclick="startGame()">PLAY NOW ▶</button>
+            </div>
+        </section>
+
+        <!-- GAME PLAY -->
+        <section id="gameArea" class="game-section hidden">
+            <h2>🌟 STAR CATCHER</h2>
+
+            <div class="game-stats">
+                <div>Score: <span id="score">0</span></div>
+                <div>Time: <span id="timer">30</span>s</div>
+                <div>Best: <span id="best">0</span></div>
+            </div>
+
+            <div id="playground">
+                <div id="player">🧺</div>
+                <div id="gameMessage">Press START to play!</div>
+            </div>
+
+            <div class="game-controls">
+                <button onclick="beginGame()">▶ START</button>
+                <button onclick="pauseGame()">Ⅱ PAUSE</button>
+                <button onclick="restartGame()">↻ RESTART</button>
+            </div>
+
+            <p class="instructions">
+                🕹️ Move using your LEFT and RIGHT arrow keys
+                or touch and drag the basket.
+                Catch the falling stars!
+            </p>
+
+            <div class="mobile-controls">
+                <button id="leftBtn">⬅</button>
+                <button id="rightBtn">➡</button>
+            </div>
+        </section>
+
+        <!-- ABOUT -->
+        <section id="about" class="about-section">
+            <h2>ABOUT NEON QUEST</h2>
+            <p>A fun gaming website made with HTML, CSS and JavaScript.
+            Challenge yourself, enjoy the animations and beat your best score!</p>
+        </section>
+
+        <footer>© 2026 NEON QUEST | GAME ON! 🎮</footer>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
